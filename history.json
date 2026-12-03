@@ -249,12 +249,12 @@
   },
   {
     "week": "Nov 30 2026",
-    "date": "2026-12-02T20:15:40Z",
-    "composite": 6.35,
-    "call": "ACCUMULATE",
+    "date": "2026-12-03T23:54:57Z",
+    "composite": 8.2,
+    "call": "AGGRESSIVE ACCUMULATE",
     "phase": "Bottoming Conditions / Accumulation",
     "valuation": "Cheap",
-    "valScore": 5.5,
+    "valScore": 6.5,
     "posture": "Cautious"
   }
 ]

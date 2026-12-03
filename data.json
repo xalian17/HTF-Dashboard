@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T20:15:40Z",
+  "generated": "2026-12-03T23:54:57Z",
   "change": {
     "sinceWeek": "Nov 23 2026",
     "valuation": null,
@@ -18,23 +18,23 @@
   },
   "raw": {
     "week": "Nov 30 2026",
-    "dayOfWeek": 3,
+    "dayOfWeek": 4,
     "year": 5,
-    "price": 59780.0,
-    "vwapSigma": -1.487,
-    "rsi": 34.3,
-    "dev200": -13.7,
+    "price": 53127.45,
+    "vwapSigma": -2.155,
+    "rsi": 29.8,
+    "dev200": -23.2,
     "above50W": false,
     "ma3550": "below",
-    "p35": -19.0,
-    "z35": -1.49,
-    "p50": -21.3,
-    "z50": -1.48,
-    "sth": 72125.11,
-    "lth": 48159.81,
-    "mvrvZ": 0.2413,
-    "nupl": 0.1234,
-    "avgBuyPrice": 53003.75,
+    "p35": -27.7,
+    "z35": -1.93,
+    "p50": -29.8,
+    "z50": -1.83,
+    "sth": 72105.03,
+    "lth": 48152.35,
+    "mvrvZ": 0.2434,
+    "nupl": 0.1245,
+    "avgBuyPrice": 52992.81,
     "event": {
       "type": "none",
       "weeks": 0
@@ -42,16 +42,16 @@
   },
   "scored": {
     "vwap": {
-      "score": 1,
-      "zone": "VALUE / PULLBACK"
+      "score": 2,
+      "zone": "DEEP VALUE"
     },
     "w200": {
       "score": 2,
       "zone": "AT / BELOW FLOOR"
     },
     "rsi": {
-      "score": 1,
-      "zone": "ACCUMULATE"
+      "score": 2,
+      "zone": "AGGR. ACCUM."
     },
     "mvrv": {
       "score": 1,
@@ -60,12 +60,12 @@
     "lth": {
       "score": 1,
       "zone": "CONSTRUCTIVE VALUE",
-      "prem": 24.128396685950392
+      "prem": 10.33199833445304
     },
     "sth": {
       "score": 1,
       "zone": "AT / BELOW STH · SUPPORT",
-      "prem": -17.11624425945416
+      "prem": -26.31935663850359
     },
     "ev": {
       "contrib": 0.0,
@@ -74,15 +74,15 @@
       "weeks": 0
     },
     "reBonus": 0,
-    "valueCore": 3,
-    "trendCore": 1.0,
-    "trendGated": 0.85,
+    "valueCore": 4,
+    "trendCore": 2.0,
+    "trendGated": 1.7,
     "chainCore": 2.5,
     "sthWeighted": 0.5,
     "mult": 0.85,
     "multLabel": "Bear · trend buys ×0.85",
-    "composite": 6.35,
-    "call": "ACCUMULATE",
+    "composite": 8.2,
+    "call": "AGGRESSIVE ACCUMULATE",
     "callKind": "pos",
     "phase": "Bottoming Conditions / Accumulation",
     "cycleNote": "Cycle timing: convention-dependent · atypical / lower confidence",
@@ -121,8 +121,8 @@
     "reclaim": false,
     "watching": false,
     "valuation": "Cheap",
-    "valScore": 5.5,
-    "valDistance": "3.0 above the Fair line",
+    "valScore": 6.5,
+    "valDistance": "4.0 above the Fair line",
     "posture": "Cautious",
     "postureNote": "below the 50W but cheap — historically worked, expect a deeper dip first"
   }
