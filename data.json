@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T09:57:06Z",
+  "generated": "2026-12-09T09:51:43Z",
   "change": {
     "sinceWeek": "Nov 30 2026",
     "valuation": null,
@@ -18,23 +18,23 @@
   },
   "raw": {
     "week": "Dec 07 2026",
-    "dayOfWeek": 2,
+    "dayOfWeek": 3,
     "year": 5,
-    "price": 47586.21,
-    "vwapSigma": -2.247,
-    "rsi": 27.9,
-    "dev200": -30.9,
+    "price": 48164.33,
+    "vwapSigma": -2.166,
+    "rsi": 28.6,
+    "dev200": -30.1,
     "above50W": false,
     "ma3550": "below",
-    "p35": -33.6,
-    "z35": -2.19,
-    "p50": -36.0,
-    "z50": -2.06,
-    "sth": 71440.42,
-    "lth": 48031.82,
-    "mvrvZ": 0.2203,
-    "nupl": 0.1142,
-    "avgBuyPrice": 52826.96,
+    "p35": -32.8,
+    "z35": -2.15,
+    "p50": -35.2,
+    "z50": -2.03,
+    "sth": 71230.83,
+    "lth": 48002.21,
+    "mvrvZ": 0.2003,
+    "nupl": 0.105,
+    "avgBuyPrice": 52783.52,
     "event": {
       "type": "none",
       "weeks": 0
@@ -58,14 +58,14 @@
       "zone": "CHEAP"
     },
     "lth": {
-      "score": 2,
-      "zone": "BELOW LTH · DEEP VALUE",
-      "prem": -0.927739152919882
+      "score": 1,
+      "zone": "CONSTRUCTIVE VALUE",
+      "prem": 0.3377344501430235
     },
     "sth": {
       "score": 1,
       "zone": "AT / BELOW STH · SUPPORT",
-      "prem": -33.390355207878116
+      "prem": -32.38274775121952
     },
     "ev": {
       "contrib": 0.0,
@@ -77,14 +77,14 @@
     "valueCore": 4,
     "trendCore": 2.0,
     "trendGated": 1.7,
-    "chainCore": 3.5,
+    "chainCore": 2.5,
     "sthWeighted": 0.5,
     "mult": 0.85,
     "multLabel": "Bear · trend buys ×0.85",
-    "composite": 9.2,
+    "composite": 8.2,
     "call": "AGGRESSIVE ACCUMULATE",
     "callKind": "pos",
-    "phase": "Deep Value / Capitulation",
+    "phase": "Bottoming Conditions / Accumulation",
     "cycleNote": "Cycle timing: convention-dependent · atypical / lower confidence",
     "confidence": {
       "tier": "Moderate-high",
@@ -101,7 +101,7 @@
         "color": "amber"
       },
       "chain": {
-        "label": "Strong",
+        "label": "Supportive",
         "color": "green"
       }
     },
@@ -121,8 +121,8 @@
     "reclaim": false,
     "watching": false,
     "valuation": "Cheap",
-    "valScore": 7.5,
-    "valDistance": "5.0 above the Fair line",
+    "valScore": 6.5,
+    "valDistance": "4.0 above the Fair line",
     "posture": "Cautious",
     "postureNote": "below the 50W but cheap — historically worked, expect a deeper dip first"
   }
