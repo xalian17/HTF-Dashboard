@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T13:10:06Z",
+  "generated": "2026-12-11T13:49:53Z",
   "change": {
     "sinceWeek": "Nov 30 2026",
     "valuation": null,
@@ -18,23 +18,23 @@
   },
   "raw": {
     "week": "Dec 07 2026",
-    "dayOfWeek": 4,
+    "dayOfWeek": 5,
     "year": 5,
-    "price": 48379.36,
-    "vwapSigma": -2.108,
-    "rsi": 28.9,
-    "dev200": -29.8,
+    "price": 46625.54,
+    "vwapSigma": -2.245,
+    "rsi": 26.6,
+    "dev200": -32.3,
     "above50W": false,
     "ma3550": "below",
-    "p35": -32.5,
-    "z35": -2.14,
-    "p50": -34.9,
-    "z50": -2.02,
-    "sth": 69749.34,
-    "lth": 47825.41,
-    "mvrvZ": 0.0231,
-    "nupl": 0.0135,
-    "avgBuyPrice": 52423.34,
+    "p35": -34.9,
+    "z35": -2.25,
+    "p50": -37.2,
+    "z50": -2.12,
+    "sth": 68735.35,
+    "lth": 47725.29,
+    "mvrvZ": -0.2126,
+    "nupl": -0.1442,
+    "avgBuyPrice": 52183.37,
     "event": {
       "type": "none",
       "weeks": 0
@@ -54,18 +54,18 @@
       "zone": "AGGR. ACCUM."
     },
     "mvrv": {
-      "score": 1,
-      "zone": "CHEAP"
+      "score": 2,
+      "zone": "DEEP VALUE"
     },
     "lth": {
-      "score": 1,
-      "zone": "CONSTRUCTIVE VALUE",
-      "prem": 1.1582754857720978
+      "score": 2,
+      "zone": "BELOW LTH · DEEP VALUE",
+      "prem": -2.3043338238489475
     },
     "sth": {
       "score": 1,
       "zone": "AT / BELOW STH · SUPPORT",
-      "prem": -30.638254068067162
+      "prem": -32.166578041720896
     },
     "ev": {
       "contrib": 0.0,
@@ -77,14 +77,14 @@
     "valueCore": 4,
     "trendCore": 2.0,
     "trendGated": 1.7,
-    "chainCore": 2.5,
+    "chainCore": 4.5,
     "sthWeighted": 0.5,
     "mult": 0.85,
     "multLabel": "Bear · trend buys ×0.85",
-    "composite": 8.2,
+    "composite": 10.2,
     "call": "AGGRESSIVE ACCUMULATE",
     "callKind": "pos",
-    "phase": "Bottoming Conditions / Accumulation",
+    "phase": "Deep Value / Capitulation",
     "cycleNote": "Cycle timing: convention-dependent · atypical / lower confidence",
     "confidence": {
       "tier": "Moderate-high",
@@ -101,7 +101,7 @@
         "color": "amber"
       },
       "chain": {
-        "label": "Supportive",
+        "label": "Strong",
         "color": "green"
       }
     },
@@ -113,7 +113,6 @@
     ],
     "weaken": [
       "valuation slips to Fair while still below the 50W (→ Avoid)",
-      "MVRV deteriorates without stabilizing",
       "a manual MSB activates",
       "STH stays underwater as trend weakens"
     ],
@@ -121,8 +120,8 @@
     "reclaim": false,
     "watching": false,
     "valuation": "Cheap",
-    "valScore": 6.5,
-    "valDistance": "4.0 above the Fair line",
+    "valScore": 8.5,
+    "valDistance": "6.0 above the Fair line",
     "posture": "Cautious",
     "postureNote": "below the 50W but cheap — historically worked, expect a deeper dip first"
   }
