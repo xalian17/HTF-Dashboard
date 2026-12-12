@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T13:49:53Z",
+  "generated": "2026-12-12T13:47:14Z",
   "change": {
     "sinceWeek": "Nov 30 2026",
     "valuation": null,
@@ -18,23 +18,23 @@
   },
   "raw": {
     "week": "Dec 07 2026",
-    "dayOfWeek": 5,
+    "dayOfWeek": 6,
     "year": 5,
-    "price": 46625.54,
-    "vwapSigma": -2.245,
-    "rsi": 26.6,
-    "dev200": -32.3,
+    "price": 47883.03,
+    "vwapSigma": -2.108,
+    "rsi": 28.2,
+    "dev200": -30.5,
     "above50W": false,
     "ma3550": "below",
-    "p35": -34.9,
-    "z35": -2.25,
-    "p50": -37.2,
-    "z50": -2.12,
-    "sth": 68735.35,
-    "lth": 47725.29,
-    "mvrvZ": -0.2126,
-    "nupl": -0.1442,
-    "avgBuyPrice": 52183.37,
+    "p35": -33.2,
+    "z35": -2.17,
+    "p50": -35.6,
+    "z50": -2.05,
+    "sth": 66969.24,
+    "lth": 47684.89,
+    "mvrvZ": -0.2931,
+    "nupl": -0.2118,
+    "avgBuyPrice": 51876.13,
     "event": {
       "type": "none",
       "weeks": 0
@@ -58,14 +58,14 @@
       "zone": "DEEP VALUE"
     },
     "lth": {
-      "score": 2,
-      "zone": "BELOW LTH · DEEP VALUE",
-      "prem": -2.3043338238489475
+      "score": 1,
+      "zone": "CONSTRUCTIVE VALUE",
+      "prem": 0.4155194653904015
     },
     "sth": {
       "score": 1,
       "zone": "AT / BELOW STH · SUPPORT",
-      "prem": -32.166578041720896
+      "prem": -28.499965058585108
     },
     "ev": {
       "contrib": 0.0,
@@ -77,11 +77,11 @@
     "valueCore": 4,
     "trendCore": 2.0,
     "trendGated": 1.7,
-    "chainCore": 4.5,
+    "chainCore": 3.5,
     "sthWeighted": 0.5,
     "mult": 0.85,
     "multLabel": "Bear · trend buys ×0.85",
-    "composite": 10.2,
+    "composite": 9.2,
     "call": "AGGRESSIVE ACCUMULATE",
     "callKind": "pos",
     "phase": "Deep Value / Capitulation",
@@ -120,8 +120,8 @@
     "reclaim": false,
     "watching": false,
     "valuation": "Cheap",
-    "valScore": 8.5,
-    "valDistance": "6.0 above the Fair line",
+    "valScore": 7.5,
+    "valDistance": "5.0 above the Fair line",
     "posture": "Cautious",
     "postureNote": "below the 50W but cheap — historically worked, expect a deeper dip first"
   }
