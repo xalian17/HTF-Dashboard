@@ -266,5 +266,15 @@
     "valuation": "Cheap",
     "valScore": 7.5,
     "posture": "Cautious"
+  },
+  {
+    "week": "Dec 14 2026",
+    "date": "2026-12-14T12:36:58Z",
+    "composite": 10.2,
+    "call": "AGGRESSIVE ACCUMULATE",
+    "phase": "Deep Value / Capitulation",
+    "valuation": "Cheap",
+    "valScore": 8.5,
+    "posture": "Cautious"
   }
 ]

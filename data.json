@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T11:50:38Z",
+  "generated": "2026-12-14T12:36:58Z",
   "change": {
-    "sinceWeek": "Nov 30 2026",
+    "sinceWeek": "Dec 07 2026",
     "valuation": null,
     "posture": null
   },
@@ -9,7 +9,7 @@
     "anchor": "2026-01-01",
     "maType": "EMA",
     "zLookback": 200,
-    "provisional": false,
+    "provisional": true,
     "dataQuality": {
       "price": "live",
       "onchain": "live"
@@ -17,24 +17,24 @@
     "fallbackMetrics": []
   },
   "raw": {
-    "week": "Dec 07 2026",
-    "dayOfWeek": 7,
+    "week": "Dec 14 2026",
+    "dayOfWeek": 1,
     "year": 5,
-    "price": 47693.57,
-    "vwapSigma": -2.114,
-    "rsi": 28.0,
-    "dev200": -30.8,
+    "price": 46793.11,
+    "vwapSigma": -2.184,
+    "rsi": 27.4,
+    "dev200": -31.9,
     "above50W": false,
     "ma3550": "below",
     "p35": -33.4,
-    "z35": -2.18,
-    "p50": -35.8,
-    "z50": -2.06,
-    "sth": 65208.47,
-    "lth": 47689.74,
-    "mvrvZ": -0.1755,
-    "nupl": -0.1172,
-    "avgBuyPrice": 51820.01,
+    "z35": -2.14,
+    "p50": -36.1,
+    "z50": -2.04,
+    "sth": 64709.89,
+    "lth": 47599.49,
+    "mvrvZ": -0.135,
+    "nupl": -0.0878,
+    "avgBuyPrice": 51682.24,
     "event": {
       "type": "none",
       "weeks": 0
@@ -58,14 +58,14 @@
       "zone": "DEEP VALUE"
     },
     "lth": {
-      "score": 1,
-      "zone": "CONSTRUCTIVE VALUE",
-      "prem": 0.008031077544146115
+      "score": 2,
+      "zone": "BELOW LTH · DEEP VALUE",
+      "prem": -1.6940937812569001
     },
     "sth": {
       "score": 1,
       "zone": "AT / BELOW STH · SUPPORT",
-      "prem": -26.859854248995575
+      "prem": -27.687854205902685
     },
     "ev": {
       "contrib": 0.0,
@@ -77,11 +77,11 @@
     "valueCore": 4,
     "trendCore": 2.0,
     "trendGated": 1.7,
-    "chainCore": 3.5,
+    "chainCore": 4.5,
     "sthWeighted": 0.5,
     "mult": 0.85,
     "multLabel": "Bear · trend buys ×0.85",
-    "composite": 9.2,
+    "composite": 10.2,
     "call": "AGGRESSIVE ACCUMULATE",
     "callKind": "pos",
     "phase": "Deep Value / Capitulation",
@@ -120,8 +120,8 @@
     "reclaim": false,
     "watching": false,
     "valuation": "Cheap",
-    "valScore": 7.5,
-    "valDistance": "5.0 above the Fair line",
+    "valScore": 8.5,
+    "valDistance": "6.0 above the Fair line",
     "posture": "Cautious",
     "postureNote": "below the 50W but cheap — historically worked, expect a deeper dip first"
   }
