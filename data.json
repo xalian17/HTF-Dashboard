@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T04:02:56Z",
+  "generated": "2026-12-19T03:58:34Z",
   "change": {
     "sinceWeek": "Dec 07 2026",
     "valuation": null,
@@ -18,23 +18,23 @@
   },
   "raw": {
     "week": "Dec 14 2026",
-    "dayOfWeek": 5,
+    "dayOfWeek": 6,
     "year": 5,
-    "price": 44772.42,
-    "vwapSigma": -2.241,
-    "rsi": 26.4,
-    "dev200": -34.8,
+    "price": 46954.95,
+    "vwapSigma": -2.025,
+    "rsi": 27.5,
+    "dev200": -31.6,
     "above50W": false,
     "ma3550": "below",
-    "p35": -36.2,
-    "z35": -2.28,
-    "p50": -38.8,
-    "z50": -2.15,
-    "sth": 61826.51,
-    "lth": 47395.13,
-    "mvrvZ": -0.1341,
-    "nupl": -0.0883,
-    "avgBuyPrice": 51065.6,
+    "p35": -33.2,
+    "z35": -2.13,
+    "p50": -35.9,
+    "z50": -2.04,
+    "sth": 61457.42,
+    "lth": 47263.8,
+    "mvrvZ": -0.1081,
+    "nupl": -0.0702,
+    "avgBuyPrice": 50962.14,
     "event": {
       "type": "none",
       "weeks": 0
@@ -60,12 +60,12 @@
     "lth": {
       "score": 2,
       "zone": "BELOW LTH · DEEP VALUE",
-      "prem": -5.533712007963687
+      "prem": -0.6534599418582587
     },
     "sth": {
       "score": 1,
       "zone": "AT / BELOW STH · SUPPORT",
-      "prem": -27.583782426017578
+      "prem": -23.597590006218937
     },
     "ev": {
       "contrib": 0.0,
