@@ -1,16 +1,5 @@
 [
   {
-    "week": "Jun 22 2026",
-    "date": "2026-06-29T00:00:00Z",
-    "composite": 6.35,
-    "call": "ACCUMULATE",
-    "phase": "Bottoming Conditions / Accumulation",
-    "valuation": "Cheap",
-    "valScore": 5.5,
-    "posture": "Cautious",
-    "backfilled": true
-  },
-  {
     "week": "Jun 29 2026",
     "date": "2026-07-06T00:00:00Z",
     "composite": 6.35,
@@ -270,6 +259,16 @@
   {
     "week": "Dec 14 2026",
     "date": "2026-12-20T03:47:12Z",
+    "composite": 10.2,
+    "call": "AGGRESSIVE ACCUMULATE",
+    "phase": "Deep Value / Capitulation",
+    "valuation": "Cheap",
+    "valScore": 8.5,
+    "posture": "Cautious"
+  },
+  {
+    "week": "Dec 21 2026",
+    "date": "2026-12-21T04:07:28Z",
     "composite": 10.2,
     "call": "AGGRESSIVE ACCUMULATE",
     "phase": "Deep Value / Capitulation",
